@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أجدع بيبو في المجرة ⭐</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="stars-container"></div>
+<div id="hearts-container"></div> <div class="lock-screen" id="lockScreen">
+    <div class="lock-box">
+        <h2>الموقع ده لأجدع بيبو وسند في الدنيا.. صاحبة الـ 7 سنين ⭐</h2>
+        <div class="fingerprint" onclick="fakeScan()"></div>
+        <input type="password" id="passwordInput" placeholder="اكتبي الباسورد يا بيبو">
+        <button class="glow-btn" onclick="checkPassword()">دخول للذكريات ✨</button>
+        <p id="errorMsg"></p>
+    </div>
+</div>
+
+<nav id="navbar" style="display:none;">
+    <h2 class="logo">بيبو الـ Bestie ⭐</h2>
+    <div class="nav-links">
+        <a href="javascript:void(0)" onclick="showSection('home')">البداية</a>
+        <a href="javascript:void(0)" onclick="showSection('friendship')">عشرتنا</a>
+        <a href="javascript:void(0)" onclick="showSection('secret')">السر</a>
+    </div>
+</nav>
+
+<div id="mainContent" style="display:none;">
+    <section id="home" class="page-section active">
+        <div class="hero">
+            <div class="image-wrapper centered-image-wrapper">
+                <div class="glow-border"></div>
+                <img src="bebo.jpeg" class="main-img" alt="Bebo">
+            </div>
+            <div class="content">
+                <h1 class="typing"></h1>
+                <p>الصحاب رزق، وإنتي كنتِ أحلى رزق في حياتي.. 7 سنين ومكملين يا أجدع واحدة عرفتها ❤️</p>
+                <button class="glow-btn" onclick="showSection('friendship')">إعرفي غلاوتك ✨</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="friendship" class="page-section">
+        <h2 class="section-title">7 سنين عِشرة وأصول ❤️</h2>
+        <div class="music-player-container">
+            <div class="music-card">
+                <div class="music-info">
+                    <span class="music-title">يدوم الأمان - بيبو ❤️</span>
+                    <div class="visualizer"><span></span><span></span><span></span><span></span></div>
+                </div>
+                <button class="music-btn" id="playPauseBtn" onclick="toggleMusic()"><span id="btnIcon">▶</span></button>
+            </div>
+            <audio id="bgMusic" loop><source src="يدوم الامان.mp3" type="audio/mpeg"></audio>
+        </div>
+
+        <div class="cards-grid">
+            <div class="card"><h3>بنت الأصول 👑</h3><p>المتربية على الغالي، اللي مابتخونش عيش وملح أبداً.</p></div>
+            <div class="card"><h3>السند والظهر 💪</h3><p>وقت ما الدنيا بتخبط، مابلاقيش غير كِتفك أشيل عليه همومي.</p></div>
+            <div class="card"><h3>أطهر قلب 🔒</h3><p>صافية من جوه ومافيش في قلبك غل، نادرة في زمننا ده يا بيبو.</p></div>
+            <div class="card"><h3>بير الأسرار 🤫</h3><p>أسراري معاكي في خزنة حديد، مالهاش مفتاح غير بكلمة منك.</p></div>
+            <div class="card"><h3>الضحكة الحلوة 🤍</h3><p>ضحكتك بتهون عليا كتير، وبتحلي الأيام الصعبة اللي بنشوفها.</p></div>
+            <div class="card"><h3>صاحبة الشدة ⚔️</h3><p>الناس بتبان في الضيق، وإنتي في الضيق كنتِ "سد عالي".</p></div>
+            <div class="card"><h3>عِشرة العُمر ✨</h3><p>7 سنين ومازهقناش، وإن شاء الله 70 سنة وإحنا إيد واحدة.</p></div>
+        </div>
+    </section>
+
+    <section id="secret" class="page-section">
+        <div class="secret-box">
+            <h2>رسالة من قلبي لأغلى بيبو..</h2>
+            <button class="glow-btn" id="revealBtn" onclick="revealSecret()">افتحي قلبي ⭐</button>
+            <div id="secretMessage" class="hidden-msg">
+                <p class="folk-letter">
+                    يا بيبو يا أجدع واحدة عيني شافتها.. أنا بقالي كتير عايز أقولك الكلام ده بس خفت الحروف متكفيش مقامك عندي. إنتي عارفة إننا بقى لنا 7 سنين مع بعض، والـ 7 سنين دول مكنوش مجرد أيام عدت، دول كانوا عمر كامل أنا اتعلمت فيه يعني إيه "سند" ويعني إيه حد يكون واقف في ضهرك بجد. يا بنت الأصول، إنتي طيبة قلبك دي اللي مخلياني لحد النهاردة مش عارف أوفي حقك، وإخلاصك في عشرتنا ده هو اللي مخليني متمسك بيكي كأنك حتة مني. 
+                    <br><br>
+                    عارفة يا بيبو، الدنيا دي ساعات بتيجي علينا وبتهد فينا، بس أنا كنت دايما لما بضيق بيا، بلاقيكي إنتي "البيت" اللي بهرب فيه من كل حاجة تعباني. إنتي مش بس صديقة، إنتي الأمان اللي الواحد بيدور عليه في وسط الزحمة دي. أنا بحب فيكي جدعنتك اللي ملهـاش آخر، وبحب فيكي إنك بتفهميني من غير ما أتكلم، وبحب روحك اللي بتنور أي مكان بتدخليه. أنا حاسس إن ربنا كافأني بيكي في السنين اللي فاتت، وإنتي كنتِ الجايزة اللي عوضتني عن أي وجع شفته.
+                    <br><br>
+                    البت دي -اللي هي إنتي- خلتني أقف على رجلي تاني لما كنت مكسور، خلتني أصدق إن لسه فيه ناس حقيقية ومعدنها ذهب. يا بيبو، أنا والله بخاف عليكي من الهوا الطاير، ونفسي دايما أشوفك أسعد واحدة في الدنيا لأنك تستاهلي كل حاجة حلوة. وجودك في يومي مابقاش حاجة عادية، بقى أساس مينفعش أعيش من غيره. أنا عايز أقولك إنك أغلى إنسانة دخلت حياتي، وإن مقـامك في قلبي ميوصلوش حد تاني مهما عمل، وإني هفضل دايما جنبك وسندك زي ما كنتِ ليا العمر كله. شكراً إنك موجودة، وشكراً إنك بيبو، وشكراً على كل مرة طبطبتي فيها على قلبي بكلامك الحنين.. ربنا يخليكي ليا وما يحرمنيش من نورك أبداً.
+                    <br><br>
+                    <span class="my-home-text">إنتي مش بس صاحبتي، إنتي My Home ❤️</span>
+                </p>
+                <div class="final-action">
+                    <button class="glow-btn cinema-btn" onclick="cinema()">عرض النهاية ⭐</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="cinemaEnd" class="cinema-end">
+    <div id="finalText" class="final-text"></div>
+    <button class="close-cinema" onclick="closeCinema()">✕</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
